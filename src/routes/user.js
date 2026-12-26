@@ -81,5 +81,5 @@ userRouter.get("/user/feed", userAuth, async (req, res) => {
         res.status(404).json({ message: err });
     }
 });
-i
+
 module.exports = userRouter;

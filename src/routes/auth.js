@@ -50,7 +50,7 @@ authRouter.post("/login", async (req, res) => {
             user.isActive = 'true';
             user.status='active';
             await user.save();
-            res.send("Login Successfully!!!!!!!!");
+            res.send(user);
         }
         else {
             res.send("Invalid Credential");
